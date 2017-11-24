@@ -40,13 +40,13 @@ Each TiVo that you wish to control should be created as an Indigo Device; In the
 ![](<Documentation/Doc-Images/EditDeviceSettings.png>)
 
 # Available Actions
-### IR Command
+### Send IR command to TiVo
 This action will send a network command that is equivalent to pressing the button on the remote.
 
-### Teleport
+### Send Teleport command to TiVo
 Teleport commands are meant to allow navigation straight to a particular TiVo section/feature. According to the documentation, the teleport command is guaranteed to succeed unless the DVR is in the process of Guided Setup.
 
-### Tune to Channel
+### Change channel on TiVo
 This command will tune the TiVo to the requested channel; the DVR must be in Live TV mode in order for the set channel command to succeed. The command may fail if a recording is in progress unless you click the option to force the change.
 
 ### Channel Selector Actions
