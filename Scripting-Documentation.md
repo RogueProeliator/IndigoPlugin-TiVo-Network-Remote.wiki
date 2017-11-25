@@ -1,5 +1,5 @@
 # Plugin Access
-The TiVo Network Remote Plugin may be accessed via the Plugin ID of **com.duncanware.tivoNetworkRemote**.
+The TiVo Network Remote Plugin may be accessed via the Plugin ID of **com.duncanware.tivoNetworkRemote**
 
 # Restarting the Plugin
     pluginId = "com.duncanware.tivoNetworkRemote"
